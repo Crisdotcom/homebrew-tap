@@ -1,6 +1,8 @@
 # Crisdotcom Homebrew Tap
 
 ```bash
+brew tap crisdotcom/tap
+brew trust --cask crisdotcom/tap/cmddock   # required by Homebrew 7+ for third-party casks
 brew install --cask crisdotcom/tap/cmddock
 ```
 
